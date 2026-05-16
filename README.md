@@ -24,4 +24,8 @@ else:
     Precio_final = precio_base
 
     return precio_final
+# ------
+# Ejecutar y mostrar resultados
+print("=== Menú del restaurante - promociones ===\n")
+ for item in menu: nombre, categiria, precio_base = item precio_ final = calcular_precio_final(item)
     
