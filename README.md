@@ -13,4 +13,6 @@ menu = [["Cocido Boyacense", "Plato Fuerte", 24.000],["Arepa de Maiz Dulce", "En
 Categoria_Objetivo = "Bebidas"
 Umbral_Precio = 5.000
 Descuento = 0.20 # 20%
- 
+ # -----
+ # Modulo (función) para calcular precio final
+ def calcular_precio_final(producto): Nombre, categiria, precio_base = producto
