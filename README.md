@@ -16,3 +16,12 @@ Descuento = 0.20 # 20%
  # -----
  # Modulo (función) para calcular precio final
  def calcular_precio_final(producto): Nombre, categiria, precio_base = producto
+
+# Verificación de condiciones
+if categoria == categoria_objetivo and precio_base > umbral_precio:
+precio_final = precio_base * (1- descuento)
+else:
+    Precio_final = precio_base
+
+    return precio_final
+    
