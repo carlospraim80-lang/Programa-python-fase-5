@@ -7,4 +7,10 @@
 # ------
 # Matriz de productos
 # Estructura: [Nombre, Categoria, Precio Base]
-menu = [["Cocido Boyacense", "Plato Fuerte", 24.000],["Arepa de Maiz Dulce", "Entrada", 3.000],["Masato", "Bebidas", 2.000],["Café Espresso", "Bebidas" 3.200],["Tarta tres leches", "Postre", 30.000],["Sancocho", "Sopa", 13.000]]
+menu = [["Cocido Boyacense", "Plato Fuerte", 24.000],["Arepa de Maiz Dulce", "Entrada", 3.000],["Masato", "Bebidas", 2.000],["Café Espresso", "Bebidas" 7.000],["Tarta tres leches", "Postre", 30.000],["Sancocho", "Sopa", 13.000]]
+# -----
+# Parámetros de la promoción
+Categoria_Objetivo = "Bebidas"
+Umbral_Precio = 5.000
+Descuento = 0.20 # 20%
+ 
